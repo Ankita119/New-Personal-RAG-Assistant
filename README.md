@@ -7,7 +7,7 @@ It comes in two versions that share the same core logic:
 - **Web app** (Streamlit): upload files in the browser and chat.
 - **Command-line app**: put files in a `docs/` folder and chat in the terminal.
 
-**Live demo:** _add your Streamlit app link here_
+**Live demo:** https://personal-rag-assistant-ng7q6hsgnnjswc8qqgicq2.streamlit.app/ 
 
 ## Features
 
@@ -163,6 +163,4 @@ Common settings are at the top of `rag_core.py` and in the functions below:
 
 Built with [LangChain](https://python.langchain.com/), [ChromaDB](https://www.trychroma.com/), [Sentence-Transformers](https://www.sbert.net/), [Groq](https://groq.com/) and [Streamlit](https://streamlit.io/).
 
-## License
 
-_Add a license (for example MIT) via GitHub's "Add file → Create new file → LICENSE" and choose a template._
